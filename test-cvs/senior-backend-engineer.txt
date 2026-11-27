@@ -1,0 +1,8 @@
+SENIOR SOFTWARE ENGINEER · BACKEND AND DISTRIBUTED SYSTEMS
+11 years building payment and data systems. Go, Java, Kotlin, PostgreSQL, Kafka, Kubernetes, AWS.
+EXPERIENCE
+Payments scale-up, Berlin, Feb 2020 – Present. Staff Engineer (since 2023), previously Senior Engineer. Tech lead for the ledger team (7 engineers). Cut settlement latency by 60%, led migration from a monolith to event-driven services, on-call lead.
+E-commerce company, Amsterdam, Jun 2016 – Jan 2020. Backend Engineer. Checkout and pricing services in Java, 99.99% availability.
+Agency, Kraków, Jul 2014 – May 2016. Junior Developer. PHP and JavaScript client projects.
+EDUCATION: MSc Computer Science, AGH University, 2014.
+LANGUAGES: Polish native, English fluent, German B1.

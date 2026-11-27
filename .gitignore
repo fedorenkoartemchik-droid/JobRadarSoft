@@ -1,0 +1,13 @@
+node_modules/
+.env
+.dev.vars
+data/
+.wrangler/
+test/e2e/shots/
+*.log
+
+# CVs of real people stay on this computer
+test-cvs/local-*
+
+# Your personal brief stays on this computer
+radar/brief.md

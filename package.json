@@ -1,0 +1,27 @@
+{
+  "name": "job-radar",
+  "version": "1.0.0",
+  "description": "Job Radar: upload a CV, name five roles, get open jobs scored against your background.",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js",
+    "check:sources": "node scripts/check-sources.js",
+    "check:boards": "node scripts/check-boards.js",
+    "selftest": "node scripts/selftest.js",
+    "selftest:read": "node scripts/selftest.js --read",
+    "radar": "node scripts/radar.js",
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.15",
+    "wrangler": "^4.0.0"
+  }
+}

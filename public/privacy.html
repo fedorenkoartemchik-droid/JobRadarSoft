@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Job Radar</title>
+<meta name="description" content="What Job Radar does with your CV and your data.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="/" aria-label="Job Radar home"><i><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.1" fill="#2438c8"/></svg></i><span>Job Radar</span></a>
+    <div class="right"><a class="btn" href="/">Back to Job Radar</a></div>
+  </header>
+  <main class="doc">
+    <h1>Privacy, in plain words</h1>
+    <p class="lead">Short version: your CV is read once to build a search profile and is not kept. You can delete everything with one button.</p>
+
+    <h2>What happens to your CV</h2>
+    <p>If you upload a PDF, the text is taken out of it inside your own browser. The file itself is not sent to us, with one exception: a scan or a photo has no text to take out, so that file is sent once for the AI to read, and is not kept. The text is sent to our server once, passed to an AI model (Claude, made by Anthropic) to produce a short profile, and then dropped. We do not save the CV text.</p>
+
+    <h2>What we keep</h2>
+    <ul>
+      <li><b>Your search profile:</b> level, skills, languages, strengths and gaps. The model is told to leave out your name, contact details and links.</li>
+      <li><b>Your searches:</b> the five roles, where and what level you asked for, and the scored results. Searches are deleted after 30 days.</li>
+      <li><b>Your email</b>, only if you join the waitlist.</li>
+      <li><b>One cookie</b> (<code>jr_session</code>) so the site remembers you. It holds a random ID, nothing personal. There are no advertising or tracking cookies and no analytics scripts.</li>
+      <li><b>Abuse counters:</b> a scrambled, non-reversible fingerprint of your network address, used only to stop the service being flooded. They expire within a day.</li>
+    </ul>
+
+    <h2>Who else sees your data</h2>
+    <p>Anthropic processes the CV text and the shortlisted job ads to produce the profile and the scores. The job sources listed at the bottom of the site receive only the job titles and location you search for, never your CV or profile. Nobody else gets your data and it is not sold.</p>
+
+    <h2>How the scores work</h2>
+    <p>A fit score is an estimate made by software from your profile and the text of a job ad. It can be wrong, and it can carry bias. It is not a hiring decision and no employer sees it. Always read the ad yourself before applying.</p>
+
+    <h2>Deleting your data</h2>
+    <p>Press <b>Delete my data</b> at the bottom of any page. Your profile, searches and waitlist email are removed straight away.</p>
+
+    <h2>Contact</h2>
+    <p id="contact">Questions about your data: contact the operator of this site.</p>
+  </main>
+  <footer><span class="note">Job Radar</span><span class="links"><a href="/">Home</a></span></footer>
+</div>
+</body>
+</html>

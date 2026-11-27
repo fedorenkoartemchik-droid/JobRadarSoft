@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Job Radar</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header>
+    <img src="icons/icon48.png" alt="" width="28" height="28">
+    <div><h1>Job Radar</h1><p id="sub">Your personal job scout</p></div>
+    <button id="settings" class="ghost" title="Settings">Settings</button>
+  </header>
+
+  <section class="stats">
+    <div><b id="n-found">0</b><span>matches found</span></div>
+    <div><b id="n-wait">0</b><span>waiting for your board</span></div>
+  </section>
+
+  <section class="actions">
+    <button id="scan" class="primary">Scan this page</button>
+    <button id="run">Search all my sources now</button>
+    <button id="save">Add this page to my sources</button>
+  </section>
+  <p id="msg" class="msg" role="status"></p>
+
+  <section>
+    <h2>LinkedIn searches</h2>
+    <p class="hint">Remote internships posted in the last month. Open one and scroll: matches are picked up as you go. Click a job to have its full ad checked.</p>
+    <div id="li" class="chips"></div>
+    <h2>Latest matches</h2>
+    <div id="list" class="list"></div>
+  </section>
+
+  <footer>
+    <button id="board" class="primary">Open my board</button>
+    <button id="copy" class="ghost">Copy list</button>
+  </footer>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

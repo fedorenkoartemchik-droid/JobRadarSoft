@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Job Radar settings</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="options">
+  <header><img src="icons/icon48.png" alt="" width="40" height="40" style="border-radius:10px"><h1>Job Radar settings</h1></header>
+
+  <div class="card">
+    <h2>What counts as a match</h2>
+    <p>Jobs you cannot take are dropped first: on-site or hybrid outside Barcelona, remote but limited to another country, needing a work permit you do not have, 3+ years of experience, or not an internship or entry-level role. The rest are scored on four things: title match, the same kind of work as the jobs you picked, whether it is a startup, and whether they value things you have built.</p>
+    <label for="include">Roles you want<small>Extra title words that raise the score, on top of the built-in list (founders associate, strategy, operations, venture, AI and so on).</small></label>
+    <textarea id="include"></textarea>
+    <label for="level">Level<small>Words that mark an entry-level role.</small></label>
+    <textarea id="level"></textarea>
+    <label for="exclude">Roles you skip<small>A job with one of these in the title is dropped.</small></label>
+    <textarea id="exclude"></textarea>
+    <label class="check"><input type="checkbox" id="remoteOnly"><span>Remote only<small>Jobs not marked remote lose points. On-site roles in Spain are kept and flagged.</small></span></label>
+    <label for="minScore">Minimum score</label>
+    <input type="number" id="minScore" min="0" max="100" step="5">
+    <label for="maxAgeDays">Only jobs posted in the last (days)<small>Older jobs are dropped. Jobs that show no date are kept and flagged.</small></label>
+    <input type="number" id="maxAgeDays" min="1" max="365" step="1">
+  </div>
+
+  <div class="card">
+    <h2>Sources</h2>
+    <p>Job boards and company careers pages the extension checks by itself. Each run reads every source quietly in the background. No tabs are opened.</p>
+    <div id="searches"></div>
+    <label for="newUrl">Add a careers page or job search<small>Paste its address. Company careers pages and filtered job-board searches both work.</small></label>
+    <div class="bar"><input type="url" id="newUrl" placeholder="https://"><button id="add">Add</button></div>
+    <label class="check"><input type="checkbox" id="himalayasOn"><span>Also search remote-job boards<small>Himalayas, Remotive, Jobicy, Arbeitnow and Remote OK. Listings open only to people in another country are dropped.</small></span></label>
+    <label class="check"><input type="checkbox" id="feedsOn"><span>Also read the 138 built-in company careers feeds<small>Tech, AI and fintech companies, read as plain data. Three best matches per company at most.</small></span></label>
+    <label class="check"><input type="checkbox" id="autoRun"><span>Search all sources once a day<small>Only while Chrome is open. Nothing opens on screen.</small></span></label>
+  </div>
+
+  <div class="card">
+    <h2>Last search</h2>
+    <p id="runWhen">No search has run yet.</p>
+    <div id="runList"></div>
+  </div>
+
+  <div class="bar"><button id="save" class="primary">Save settings</button><button id="reset" class="ghost">Back to defaults</button><span id="msg" class="msg" role="status"></span></div>
+
+  <script src="shared.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+name = "job-radar"
+main = "src/worker.js"
+compatibility_date = "2026-06-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "job-radar"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Secrets are set with `npx wrangler secret put NAME`, never written here:
+#   SESSION_SECRET, ANTHROPIC_API_KEY, ADZUNA_APP_ID, ADZUNA_APP_KEY
+
+[vars]
+TRIAL_HOURS = "48"
+MAX_SEARCHES_PER_TRIAL = "6"
+MAX_SEARCHES_PER_DAY = "300"
